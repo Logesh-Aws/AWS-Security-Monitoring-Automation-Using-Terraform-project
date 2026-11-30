@@ -13,3 +13,4 @@ override.tf.json
 .env.*
 *.pem
 *.key
+tfplan
